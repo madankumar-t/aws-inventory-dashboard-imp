@@ -1,0 +1,13 @@
+# Example accounts file for bulk role creation
+# Format: ACCOUNT_ID:ACCOUNT_NAME
+# Or: ACCOUNT_ID (name will be auto-generated)
+
+# Production Accounts
+123456789012:Production
+987654321098:Development
+111222333444:Staging
+
+# Testing Accounts
+555666777888:Test-Environment-1
+999888777666:Test-Environment-2
+
